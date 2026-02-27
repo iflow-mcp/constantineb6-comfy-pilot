@@ -1,9 +1,11 @@
 [project]
-name = "comfy-pilot"
+name = "iflow-mcp_constantineb6-comfy-pilot"
 description = "MCP server + embedded terminal that lets Claude Code see and edit your ComfyUI workflows"
 version = "1.0.24"
 license = { file = "LICENSE" }
 dependencies = []
+[project.scripts]
+mcp_server = "mcp_server:main"
 
 [project.optional-dependencies]
 dev = ["pytest"]
